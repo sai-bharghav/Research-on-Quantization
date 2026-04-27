@@ -1,0 +1,73 @@
+[project]
+name = "QuantResearch"
+# and the entry point:
+QuantResearch = "rag_research.main:main"
+version = "0.1.0"
+description = "RAG Research Pipeline: Baseline → KV Cache → TurboQuant"
+requires-python = ">=3.11"
+
+dependencies = [
+    "langchain>=1.2.15",
+    "langchain-openai>=1.2.1",          # ChatOpenAI, OpenAIEmbeddings
+    "langchain-core>=1.3.2",            # Document, ChatPromptTemplate, RunnablePassthrough
+    "langchain-community>=0.4.1",       # community integrations (FAISS wrapper etc.)
+    "langchain-text-splitters>=1.1.2",  # RecursiveCharacterTextSplitter — own package in 1.0+
+
+    # --- Vector store ---
+    "faiss-cpu>=1.13.2",                # use faiss-gpu if running on a GPU instance
+
+    # --- Data ---
+    "yfinance==0.2.51",                 # pinned — newer versions have breaking API changes
+
+    # --- ML / Math ---
+    "numpy>=2.4.4",
+    "pandas>=3.0.2",
+    "tiktoken>=0.12.0",                 # OpenAI tokenizer — token counting without API calls
+]
+
+[project.optional-dependencies]
+# Uncomment when moving to local Mistral / Gemma inference
+local-models = [
+    "torch>=2.2.0",
+    "transformers>=4.40.0",
+    "accelerate>=0.27.0",
+    "bitsandbytes>=0.42.0",            # 4-bit / 8-bit quantization for local models
+]
+
+# Dev tools
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.23.0",
+    "ruff>=0.4.0",                     # linter + formatter
+    "mypy>=1.10.0",                    # type checker
+    "python-dotenv>=1.0.0",            # load .env for local dev
+]
+
+[project.scripts]
+# Run the full pipeline: uv run rag-research
+rag-research = "rag_research.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/rag_research"]
+
+# --- uv config ---
+[tool.uv]
+# Tells uv to use the src/ layout
+package = true
+
+# --- Ruff (linter) ---
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]              # errors, pyflakes, isort
+
+# --- Mypy (type checker) ---
+[tool.mypy]
+python_version = "3.10"
+ignore_missing_imports = true

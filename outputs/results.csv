@@ -1,0 +1,80 @@
+Stage,Dataset,Query,Latency (s),Input Tokens,Output Tokens,Cost ($),Answer Length,Context Tokens,Memory (KB),KV Cache (KB),Compression,Bit Width,Vec Similarity,Answer Quality
+Baseline RAG,AAPL Financial Statements,What is the revenue growth trend for AAPL ove...,2.837,825,113,0.000196,359,757,48.0,6056.0,1.0,32,0.25,0.9
+Baseline RAG,AAPL Financial Statements,How has AAPL's gross profit margin changed re...,1.639,726,61,0.00015,221,663,48.0,5304.0,1.0,32,0.222,0.886
+Baseline RAG,AAPL Financial Statements,What are AAPL's total operating expenses?,0.694,781,20,0.000134,61,720,48.0,5760.0,1.0,32,0.333,0.92
+Baseline RAG,AAPL Financial Statements,Describe AAPL's net income performance.,2.1,723,135,0.000194,541,663,48.0,5304.0,1.0,32,0.2,0.82
+Baseline RAG,AAPL Financial Statements,What is AAPL's EBITDA trend?,2.609,819,167,0.000228,615,757,48.0,6056.0,1.0,32,0.0,0.767
+Baseline RAG,AAPL Financial Statements,What has AAPL spent on AI and R&D investment?,1.714,727,64,0.000152,239,663,48.0,5304.0,1.0,32,0.267,0.9
+Baseline RAG,AAPL Financial Statements,How is AAPL's AI strategy reflected in their ...,2.189,785,133,0.000202,628,720,48.0,5760.0,1.0,32,0.0,0.843
+KV Cache (ctx=512),AAPL Financial Statements,What is the revenue growth trend for AAPL ove...,1.807,578,108,0.000151,353,512,48.0,4096.0,1.0,16,0.0,0.9
+KV Cache (ctx=512),AAPL Financial Statements,How has AAPL's gross profit margin changed re...,0.81,573,47,0.000114,163,512,48.0,4096.0,1.0,16,0.0,0.886
+KV Cache (ctx=1024),AAPL Financial Statements,What is the revenue growth trend for AAPL ove...,1.646,1090,113,0.000231,357,1024,48.0,8192.0,1.0,16,0.0,0.9
+KV Cache (ctx=1024),AAPL Financial Statements,How has AAPL's gross profit margin changed re...,1.049,1085,61,0.000199,221,1024,48.0,8192.0,1.0,16,0.0,0.886
+KV Cache (ctx=2048),AAPL Financial Statements,What is the revenue growth trend for AAPL ove...,2.079,1660,104,0.000311,353,1594,48.0,12752.0,1.0,16,0.0,0.9
+KV Cache (ctx=2048),AAPL Financial Statements,How has AAPL's gross profit margin changed re...,1.205,1655,61,0.000285,221,1594,48.0,12752.0,1.0,16,0.0,0.886
+KV Cache (ctx=4096),AAPL Financial Statements,What is the revenue growth trend for AAPL ove...,1.598,1660,104,0.000311,353,1594,48.0,12752.0,1.0,16,0.0,0.9
+KV Cache (ctx=4096),AAPL Financial Statements,How has AAPL's gross profit margin changed re...,1.257,1655,61,0.000285,221,1594,48.0,12752.0,1.0,16,0.0,0.886
+TurboQuant (16-bit),AAPL Financial Statements,What is the revenue growth trend for AAPL ove...,2.966,678,142,0.000197,484,612,24.0,4896.0,2.0,16,1.0,0.85
+TurboQuant (16-bit),AAPL Financial Statements,How has AAPL's gross profit margin changed re...,1.381,673,62,0.000149,228,612,24.0,4896.0,2.0,16,1.0,0.886
+TurboQuant (16-bit),AAPL Financial Statements,What are AAPL's total operating expenses?,1.732,595,106,0.000163,375,536,24.0,4288.0,2.0,16,1.0,0.92
+TurboQuant (8-bit),AAPL Financial Statements,What is the revenue growth trend for AAPL ove...,2.171,678,143,0.000198,452,612,12.0,4896.0,4.0,8,1.0,0.9
+TurboQuant (8-bit),AAPL Financial Statements,How has AAPL's gross profit margin changed re...,1.288,673,62,0.000149,228,612,12.0,4896.0,4.0,8,1.0,0.886
+TurboQuant (8-bit),AAPL Financial Statements,What are AAPL's total operating expenses?,2.001,595,104,0.000162,370,536,12.0,4288.0,4.0,8,1.0,0.92
+TurboQuant (4-bit),AAPL Financial Statements,What is the revenue growth trend for AAPL ove...,1.912,678,142,0.000197,484,612,6.0,4896.0,8.0,4,0.9981,0.85
+TurboQuant (4-bit),AAPL Financial Statements,How has AAPL's gross profit margin changed re...,1.085,673,62,0.000149,228,612,6.0,4896.0,8.0,4,0.9981,0.886
+TurboQuant (4-bit),AAPL Financial Statements,What are AAPL's total operating expenses?,1.432,671,20,0.000123,61,612,6.0,4896.0,8.0,4,0.9981,0.92
+TurboQuant (3-bit),AAPL Financial Statements,What is the revenue growth trend for AAPL ove...,2.093,678,142,0.000197,484,612,4.5,4896.0,10.67,3,0.9912,0.85
+TurboQuant (3-bit),AAPL Financial Statements,How has AAPL's gross profit margin changed re...,1.165,673,67,0.000152,244,612,4.5,4896.0,10.67,3,0.9912,0.886
+TurboQuant (3-bit),AAPL Financial Statements,What are AAPL's total operating expenses?,2.011,595,106,0.000163,375,536,4.5,4288.0,10.67,3,0.9912,0.92
+Baseline RAG,MSFT Market News,What are the latest developments for Microsof...,2.98,310,168,0.00015,783,250,84.0,2000.0,1.0,32,0.0,0.7
+Baseline RAG,MSFT Market News,Has there been any news about MSFT acquisitio...,1.183,284,66,8.5e-05,374,221,84.0,1768.0,1.0,32,0.286,0.64
+Baseline RAG,MSFT Market News,What do analysts say about Microsoft's AI str...,2.094,326,117,0.000122,572,264,84.0,2112.0,1.0,32,0.143,0.729
+Baseline RAG,MSFT Market News,Are there any regulatory concerns mentioned f...,1.514,279,80,9.2e-05,468,219,84.0,1752.0,1.0,32,0.056,0.886
+Baseline RAG,MSFT Market News,What is the market sentiment around Microsoft...,2.081,338,149,0.000143,722,277,84.0,2216.0,1.0,32,0.267,0.82
+Baseline RAG,MSFT Market News,What AI products has Microsoft announced rece...,1.297,310,73,9.3e-05,446,250,84.0,2000.0,1.0,32,0.467,0.5
+Baseline RAG,MSFT Market News,How is Microsoft's Copilot performing in the ...,1.197,210,65,7.3e-05,363,149,84.0,1192.0,1.0,32,0.25,0.92
+KV Cache (ctx=512),MSFT Market News,What are the latest developments for Microsof...,3.656,570,311,0.000272,1418,512,84.0,4096.0,1.0,16,0.0,0.7
+KV Cache (ctx=512),MSFT Market News,Has there been any news about MSFT acquisitio...,1.217,574,63,0.000124,360,512,84.0,4096.0,1.0,16,0.0,0.6
+KV Cache (ctx=1024),MSFT Market News,What are the latest developments for Microsof...,4.146,767,370,0.000337,1660,709,84.0,5672.0,1.0,16,0.0,0.7
+KV Cache (ctx=1024),MSFT Market News,Has there been any news about MSFT acquisitio...,1.103,771,69,0.000157,390,709,84.0,5672.0,1.0,16,0.0,0.64
+KV Cache (ctx=2048),MSFT Market News,What are the latest developments for Microsof...,5.055,767,370,0.000337,1663,709,84.0,5672.0,1.0,16,0.0,0.7
+KV Cache (ctx=2048),MSFT Market News,Has there been any news about MSFT acquisitio...,1.489,771,69,0.000157,390,709,84.0,5672.0,1.0,16,0.0,0.64
+KV Cache (ctx=4096),MSFT Market News,What are the latest developments for Microsof...,4.232,767,366,0.000335,1645,709,84.0,5672.0,1.0,16,0.0,0.7
+KV Cache (ctx=4096),MSFT Market News,Has there been any news about MSFT acquisitio...,1.213,771,69,0.000157,390,709,84.0,5672.0,1.0,16,0.0,0.64
+TurboQuant (16-bit),MSFT Market News,What are the latest developments for Microsof...,1.749,238,121,0.000114,659,180,42.0,1440.0,2.0,16,1.0,0.8
+TurboQuant (16-bit),MSFT Market News,Has there been any news about MSFT acquisitio...,1.352,218,73,8.3e-05,421,156,42.0,1248.0,2.0,16,1.0,0.64
+TurboQuant (16-bit),MSFT Market News,What do analysts say about Microsoft's AI str...,1.586,216,87,9.1e-05,516,156,42.0,1248.0,2.0,16,1.0,0.671
+TurboQuant (8-bit),MSFT Market News,What are the latest developments for Microsof...,1.771,238,121,0.000114,659,180,21.0,1440.0,4.0,8,1.0,0.8
+TurboQuant (8-bit),MSFT Market News,Has there been any news about MSFT acquisitio...,1.35,218,73,8.3e-05,421,156,21.0,1248.0,4.0,8,1.0,0.64
+TurboQuant (8-bit),MSFT Market News,What do analysts say about Microsoft's AI str...,2.251,216,66,7.8e-05,372,156,21.0,1248.0,4.0,8,1.0,0.771
+TurboQuant (4-bit),MSFT Market News,What are the latest developments for Microsof...,2.207,238,106,0.000105,589,180,10.5,1440.0,8.0,4,0.998,0.8
+TurboQuant (4-bit),MSFT Market News,Has there been any news about MSFT acquisitio...,1.384,218,72,8.2e-05,417,156,10.5,1248.0,8.0,4,0.998,0.64
+TurboQuant (4-bit),MSFT Market News,What do analysts say about Microsoft's AI str...,2.162,216,119,0.00011,692,156,10.5,1248.0,8.0,4,0.998,0.671
+TurboQuant (3-bit),MSFT Market News,What are the latest developments for Microsof...,1.491,238,98,0.000101,525,180,7.88,1440.0,10.67,3,0.9907,0.5
+TurboQuant (3-bit),MSFT Market News,Has there been any news about MSFT acquisitio...,1.326,218,73,8.3e-05,421,156,7.88,1248.0,10.67,3,0.9907,0.64
+TurboQuant (3-bit),MSFT Market News,What do analysts say about Microsoft's AI str...,1.466,198,88,8.9e-05,506,138,7.88,1104.0,10.67,3,0.9907,0.671
+Baseline RAG,NVDA AI Data,What is NVDA's revenue from data center and A...,1.425,478,69,0.000119,275,413,72.0,3304.0,1.0,32,0.333,0.95
+Baseline RAG,NVDA AI Data,How has Nvidia's gross margin changed with AI...,1.656,377,106,0.000126,552,316,72.0,2528.0,1.0,32,0.167,0.8
+Baseline RAG,NVDA AI Data,What do analysts say about Nvidia's AI domina...,1.72,377,125,0.000137,608,316,72.0,2528.0,1.0,32,0.143,0.671
+Baseline RAG,NVDA AI Data,Are there any supply chain risks mentioned fo...,0.72,527,14,9.3e-05,70,464,72.0,3712.0,1.0,32,0.0,0.5
+Baseline RAG,NVDA AI Data,What is Nvidia's competitive position in the ...,1.557,379,127,0.000139,645,316,72.0,2528.0,1.0,32,0.333,0.843
+KV Cache (ctx=512),NVDA AI Data,What is NVDA's revenue from data center and A...,1.228,575,79,0.000134,346,512,72.0,4096.0,1.0,16,0.0,0.95
+KV Cache (ctx=512),NVDA AI Data,How has Nvidia's gross margin changed with AI...,1.699,573,118,0.000157,626,512,72.0,4096.0,1.0,16,0.0,0.75
+KV Cache (ctx=1024),NVDA AI Data,What is NVDA's revenue from data center and A...,1.274,1087,82,0.000212,399,1024,72.0,8192.0,1.0,16,0.0,0.85
+KV Cache (ctx=1024),NVDA AI Data,How has Nvidia's gross margin changed with AI...,1.182,1085,75,0.000208,292,1024,72.0,8192.0,1.0,16,0.0,0.9
+KV Cache (ctx=2048),NVDA AI Data,What is NVDA's revenue from data center and A...,1.168,1441,76,0.000262,368,1378,72.0,11024.0,1.0,16,0.0,0.85
+KV Cache (ctx=2048),NVDA AI Data,How has Nvidia's gross margin changed with AI...,1.743,1439,115,0.000285,497,1378,72.0,11024.0,1.0,16,0.0,0.85
+KV Cache (ctx=4096),NVDA AI Data,What is NVDA's revenue from data center and A...,1.168,1441,76,0.000262,368,1378,72.0,11024.0,1.0,16,0.0,0.85
+KV Cache (ctx=4096),NVDA AI Data,How has Nvidia's gross margin changed with AI...,1.555,1439,94,0.000272,397,1378,72.0,11024.0,1.0,16,0.0,0.9
+TurboQuant (16-bit),NVDA AI Data,What is NVDA's revenue from data center and A...,2.29,388,65,0.000107,346,325,36.0,2600.0,2.0,16,1.0,0.85
+TurboQuant (16-bit),NVDA AI Data,How has Nvidia's gross margin changed with AI...,1.725,487,105,0.000146,577,426,36.0,3408.0,2.0,16,1.0,0.7
+TurboQuant (16-bit),NVDA AI Data,What do analysts say about Nvidia's AI domina...,2.143,432,154,0.000167,789,372,36.0,2976.0,2.0,16,1.0,0.671
+TurboQuant (8-bit),NVDA AI Data,What is NVDA's revenue from data center and A...,1.202,388,72,0.000111,387,325,18.0,2600.0,4.0,8,1.0,0.9
+TurboQuant (8-bit),NVDA AI Data,How has Nvidia's gross margin changed with AI...,2.286,487,105,0.000146,582,426,18.0,3408.0,4.0,8,1.0,0.7
+TurboQuant (8-bit),NVDA AI Data,What do analysts say about Nvidia's AI domina...,2.622,432,152,0.000166,779,372,18.0,2976.0,4.0,8,1.0,0.671
+TurboQuant (4-bit),NVDA AI Data,What is NVDA's revenue from data center and A...,1.446,470,73,0.000124,388,407,9.0,3256.0,8.0,4,0.998,0.95
+TurboQuant (4-bit),NVDA AI Data,How has Nvidia's gross margin changed with AI...,1.882,487,104,0.000145,575,426,9.0,3408.0,8.0,4,0.998,0.7
+TurboQuant (4-bit),NVDA AI Data,What do analysts say about Nvidia's AI domina...,10.807,432,154,0.000167,789,372,9.0,2976.0,8.0,4,0.998,0.671
+TurboQuant (3-bit),NVDA AI Data,What is NVDA's revenue from data center and A...,1.484,470,73,0.000124,388,407,6.75,3256.0,10.67,3,0.9909,0.95
+TurboQuant (3-bit),NVDA AI Data,How has Nvidia's gross margin changed with AI...,1.831,487,121,0.000155,651,426,6.75,3408.0,10.67,3,0.9909,0.8
+TurboQuant (3-bit),NVDA AI Data,What do analysts say about Nvidia's AI domina...,2.439,432,124,0.000149,672,372,6.75,2976.0,10.67,3,0.9909,0.671

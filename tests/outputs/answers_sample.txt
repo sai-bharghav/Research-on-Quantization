@@ -1,0 +1,148 @@
+RAG RESEARCH PIPELINE — SAMPLE ANSWERS
+Generated: 2026-04-26 18:25:49
+========================================================================
+
+Stage:       Baseline RAG
+Dataset:     AAPL Financial Statements
+Query:       What is the revenue growth trend for AAPL over the last 3 years?
+Answer:      AAPL's revenue growth trend over the last three years is as follows:
+
+- **2022**: Revenue growth of **7.8%** (compared to 2021)
+- **2023**: Revenue decline of **-2.8%** (compared to 2022)
+- **2024**: Revenue growth of **2.0%** (compared to 2023)
+
+Overall, AAPL experienced a strong growth in 2022, followed by a decline in 2023, and a modest recovery in 2024.
+Latency:     2.455s
+Cost:        $0.000207
+Quality:     0.9
+Compression: 1.0x
+------------------------------------------------------------------------
+
+Stage:       KV Cache (ctx=512)
+Dataset:     AAPL Financial Statements
+Query:       What is the revenue growth trend for AAPL over the last 3 years?
+Answer:      AAPL's revenue growth trend over the last three years is as follows:
+
+- **2022**: Revenue growth was **7.8%**.
+- **2023**: Revenue declined by **2.8%**.
+- **2024**: Revenue growth is projected at **2.0%**.
+
+Overall, AAPL experienced a significant increase in revenue in 2022, followed by a decline in 2023, and a modest recovery in 2024.
+Latency:     1.725s
+Cost:        $0.000144
+Quality:     0.9
+Compression: 1.0x
+------------------------------------------------------------------------
+
+Stage:       KV Cache (ctx=1024)
+Dataset:     AAPL Financial Statements
+Query:       What is the revenue growth trend for AAPL over the last 3 years?
+Answer:      AAPL's revenue growth trend over the last three years is as follows:
+
+- **2022**: Revenue growth of **7.8%** (compared to 2021)
+- **2023**: Revenue decline of **-2.8%** (compared to 2022)
+- **2024**: Revenue growth of **2.0%** (compared to 2023)
+
+Overall, AAPL experienced a strong growth in 2022, followed by a decline in 2023, and a modest recovery in 2024.
+Latency:     2.048s
+Cost:        $0.000231
+Quality:     0.9
+Compression: 1.0x
+------------------------------------------------------------------------
+
+Stage:       KV Cache (ctx=2048)
+Dataset:     AAPL Financial Statements
+Query:       What is the revenue growth trend for AAPL over the last 3 years?
+Answer:      The revenue growth trend for AAPL over the last three years is as follows:
+
+- **2022**: Revenue growth was **7.8%** (compared to 2021).
+- **2023**: Revenue growth declined to **-2.8%**.
+- **2024**: Revenue growth is projected to be **2.0%**.
+
+Overall, AAPL experienced a peak growth in 2022, followed by a decline in 2023, and a slight recovery in 2024.
+Latency:     1.443s
+Cost:        $0.000311
+Quality:     0.9
+Compression: 1.0x
+------------------------------------------------------------------------
+
+Stage:       KV Cache (ctx=4096)
+Dataset:     AAPL Financial Statements
+Query:       What is the revenue growth trend for AAPL over the last 3 years?
+Answer:      The revenue growth trend for AAPL over the last three years is as follows:
+
+- **2022**: Revenue growth was **7.8%** (compared to 2021).
+- **2023**: Revenue growth declined to **-2.8%**.
+- **2024**: Revenue growth is projected to be **2.0%**.
+
+Overall, AAPL experienced a peak growth in 2022, followed by a decline in 2023, and a slight recovery in 2024.
+Latency:     1.835s
+Cost:        $0.000311
+Quality:     0.9
+Compression: 1.0x
+------------------------------------------------------------------------
+
+Stage:       TurboQuant (16-bit)
+Dataset:     AAPL Financial Statements
+Query:       What is the revenue growth trend for AAPL over the last 3 years?
+Answer:      AAPL's revenue growth trend over the last three years shows a slight decline. The total revenue figures are as follows:
+
+- 2022: $394,328,000,000
+- 2023: $383,285,000,000
+- 2024: $391,035,000,000
+
+From 2022 to 2023, revenue decreased by approximately 2.65%. However, from 2023 to 2024, revenue increased by about 2.0%. Overall, while there was a decline in 2023, the revenue has shown a recovery in 2024, indicating a mixed trend with a slight upward movement in the most recent year.
+Latency:     3.003s
+Cost:        $0.000197
+Quality:     0.85
+Compression: 2.0x
+------------------------------------------------------------------------
+
+Stage:       TurboQuant (8-bit)
+Dataset:     AAPL Financial Statements
+Query:       What is the revenue growth trend for AAPL over the last 3 years?
+Answer:      AAPL's revenue growth trend over the last three years shows a slight decline. The total revenue figures are as follows:
+
+- 2022: $394,328,000,000
+- 2023: $383,285,000,000
+- 2024: $391,035,000,000
+
+From 2022 to 2023, revenue decreased by approximately 2.65%. However, from 2023 to 2024, revenue increased by about 2.0%. Overall, while there was a decline in 2023, the revenue has shown a recovery in 2024, indicating a mixed trend with a slight upward movement in the most recent year.
+Latency:     2.685s
+Cost:        $0.000197
+Quality:     0.85
+Compression: 4.0x
+------------------------------------------------------------------------
+
+Stage:       TurboQuant (4-bit)
+Dataset:     AAPL Financial Statements
+Query:       What is the revenue growth trend for AAPL over the last 3 years?
+Answer:      AAPL's revenue growth trend over the last three years shows a slight decline. The total revenue figures are as follows:
+
+- 2022: $394,328,000,000
+- 2023: $383,285,000,000
+- 2024: $391,035,000,000
+
+From 2022 to 2023, revenue decreased by approximately 2.65%. However, from 2023 to 2024, revenue increased by about 2.0%. Overall, while there was a decline in 2023, the revenue has shown a recovery in 2024, indicating a mixed trend with a slight upward movement in the most recent year.
+Latency:     2.754s
+Cost:        $0.000197
+Quality:     0.85
+Compression: 8.0x
+------------------------------------------------------------------------
+
+Stage:       TurboQuant (3-bit)
+Dataset:     AAPL Financial Statements
+Query:       What is the revenue growth trend for AAPL over the last 3 years?
+Answer:      AAPL's revenue growth trend over the last three years shows a slight decline. The total revenue figures are as follows:
+
+- 2022: $394,328,000,000
+- 2023: $383,285,000,000
+- 2024: $391,035,000,000
+
+From 2022 to 2023, revenue decreased by approximately 2.65%. However, from 2023 to 2024, revenue increased by about 2.0%. Overall, while there was a decline in 2023, the revenue has shown a recovery in 2024, indicating a mixed trend with a slight upward movement in the most recent year.
+Latency:     2.733s
+Cost:        $0.000197
+Quality:     0.85
+Compression: 10.67x
+------------------------------------------------------------------------
+
