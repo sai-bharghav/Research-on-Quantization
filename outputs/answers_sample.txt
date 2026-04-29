@@ -1,19 +1,18 @@
 RAG RESEARCH PIPELINE — SAMPLE ANSWERS
-Generated: 2026-04-26 18:38:10
+Generated: 2026-04-28 21:19:44
 ========================================================================
 
 Stage:       Baseline RAG
 Dataset:     AAPL Financial Statements
 Query:       What is the revenue growth trend for AAPL over the last 3 years?
-Answer:      AAPL's revenue growth trend over the last three years is as follows:
+Answer:      AAPL's total revenue growth trend over the last three years is as follows:
 
-- **2022**: Revenue growth of **7.8%** (compared to 2021)
-- **2023**: Revenue decline of **-2.8%** (compared to 2022)
-- **2024**: Revenue growth of **2.0%** (compared to 2023)
+- FY2022 to FY2023: Decreased from $394.3 billion to $383.3 billion, a decline of approximately 2.5%.
+- FY2023 to FY2024: Increased from $383.3 billion to $391.0 billion, a growth of approximately 2.0%.
 
-Overall, AAPL experienced a strong growth in 2022, followed by a decline in 2023, and a modest recovery in 2024.
-Latency:     2.837s
-Cost:        $0.000196
+Overall, AAPL experienced a decline in revenue from FY2022 to FY2023, followed by a modest recovery in FY2024.
+Latency:     5.883s
+Cost:        $0.000204
 Quality:     0.9
 Compression: 1.0x
 ------------------------------------------------------------------------
@@ -21,30 +20,44 @@ Compression: 1.0x
 Stage:       KV Cache (ctx=512)
 Dataset:     AAPL Financial Statements
 Query:       What is the revenue growth trend for AAPL over the last 3 years?
-Answer:      The revenue growth trend for AAPL over the last three years is as follows:
+Answer:      AAPL's revenue growth trend over the last three years shows mixed results across different segments and geographies:
 
-- **2022**: Revenue growth of **7.8%** (compared to 2021)
-- **2023**: Revenue growth of **-2.8%** (compared to 2022)
-- **2024**: Revenue growth of **2.0%** (compared to 2023)
+1. **Overall Revenue**: The specific overall revenue figures are not provided, but segment and geographic data indicate fluctuations.
+   
+2. **iPhone Revenue**: Slight increase from FY2023 to FY2024 ($201.18 billion vs. $200.58 billion), but a decline from FY2022 ($205.49 billion).
 
-Overall, AAPL experienced a decline in revenue growth in 2023, followed by a modest recovery in 2024.
-Latency:     1.807s
-Cost:        $0.000151
-Quality:     0.9
+3. **Mac Revenue**: Increased from FY2023 to FY2024 ($29.98 billion vs. $29.36 billion), but significantly decreased from FY2022 ($40.18 billion).
+
+4. **iPad Revenue**: Decreased from FY2023 to FY2024 ($26.69 billion vs. $28.30 billion) and also from FY2022 ($29.29 billion).
+
+5. **Wearables Revenue**: Decreased from FY2023 to FY2024 ($37.01 billion vs. $39.85 billion) and from FY2022 ($41.24 billion).
+
+6. **Services Revenue**: Strong growth from FY2023 to FY2024 ($96.17 billion vs. $85.20 billion), continuing an upward trend from FY2022 ($78.13 billion).
+
+7. **Geographic Revenue**:
+   - **Americas**: Growth of 2.8% in FY2024, recovering from a decline in FY2023 (-4.2%).
+   - **Europe**: Growth of 7.5% in FY2024, following a slight decline in FY2023 (-0.9%).
+   - **Greater China**: Decline of 7.7% in FY2024, continuing a downward trend from FY2023 (-2.2%).
+   - **Japan**: Growth from FY2023 to FY2024 ($25.05 billion vs. $24.26 billion).
+   - **Rest of Asia Pacific**: Growth from FY2023 to FY2024 ($30.66 billion vs. $29.62 billion).
+
+In summary, AAPL has experienced growth in Services and some geographic regions, while other segments like iPhone, Mac, iPad, and Wearables have shown mixed or declining trends.
+Latency:     9.294s
+Cost:        $0.000357
+Quality:     0.8
 Compression: 1.0x
 ------------------------------------------------------------------------
 
 Stage:       KV Cache (ctx=1024)
 Dataset:     AAPL Financial Statements
 Query:       What is the revenue growth trend for AAPL over the last 3 years?
-Answer:      AAPL's revenue growth trend over the last three years is as follows:
+Answer:      AAPL's revenue growth trend over the last three years shows fluctuations:
 
-- **2022**: Revenue growth of **7.8%** (compared to 2021)
-- **2023**: Revenue decline of **-2.8%** (compared to 2022)
-- **2024**: Revenue growth of **2.0%** (compared to 2023)
+- **FY2022 to FY2023**: Revenue decreased from $394.3 billion to $383.3 billion, a decline of approximately 2.5%.
+- **FY2023 to FY2024**: Revenue increased from $383.3 billion to $391.0 billion, a growth of about 2.0%.
 
-Overall, AAPL experienced a peak growth in 2022, followed by a decline in 2023, and a modest recovery in 2024.
-Latency:     1.646s
+Overall, AAPL experienced a slight decline in revenue from FY2022 to FY2023, followed by a modest recovery in FY2024.
+Latency:     2.151s
 Cost:        $0.000231
 Quality:     0.9
 Compression: 1.0x
@@ -53,15 +66,14 @@ Compression: 1.0x
 Stage:       KV Cache (ctx=2048)
 Dataset:     AAPL Financial Statements
 Query:       What is the revenue growth trend for AAPL over the last 3 years?
-Answer:      The revenue growth trend for AAPL over the last three years is as follows:
+Answer:      AAPL's total revenue growth trend over the last three years is as follows:
 
-- **2022**: Revenue growth was **7.8%** (compared to 2021).
-- **2023**: Revenue growth declined to **-2.8%**.
-- **2024**: Revenue growth is projected to be **2.0%**.
+- **FY2022 to FY2023**: Revenue decreased from $394.33 billion to $383.29 billion, a decline of approximately 2.6%.
+- **FY2023 to FY2024**: Revenue increased from $383.29 billion to $391.04 billion, a growth of approximately 2.0%.
 
-Overall, AAPL experienced a peak growth in 2022, followed by a decline in 2023, and a slight recovery in 2024.
-Latency:     2.079s
-Cost:        $0.000311
+Overall, AAPL experienced a decline in revenue from FY2022 to FY2023, followed by a slight recovery in FY2024.
+Latency:     2.821s
+Cost:        $0.000385
 Quality:     0.9
 Compression: 1.0x
 ------------------------------------------------------------------------
@@ -69,95 +81,86 @@ Compression: 1.0x
 Stage:       KV Cache (ctx=4096)
 Dataset:     AAPL Financial Statements
 Query:       What is the revenue growth trend for AAPL over the last 3 years?
-Answer:      The revenue growth trend for AAPL over the last three years is as follows:
+Answer:      AAPL's total revenue growth trend over the last three years is as follows:
 
-- **2022**: Revenue growth was **7.8%** (compared to 2021).
-- **2023**: Revenue growth declined to **-2.8%**.
-- **2024**: Revenue growth is projected to be **2.0%**.
+- **FY2022**: $394.33 billion
+- **FY2023**: $383.29 billion (decrease of 2.6% from FY2022)
+- **FY2024**: $391.04 billion (increase of 2.8% from FY2023)
 
-Overall, AAPL experienced a peak growth in 2022, followed by a decline in 2023, and a slight recovery in 2024.
-Latency:     1.598s
-Cost:        $0.000311
+Overall, AAPL experienced a decline in revenue from FY2022 to FY2023, followed by a recovery in FY2024, resulting in a slight overall increase of 0.2% from FY2022 to FY2024.
+Latency:     2.62s
+Cost:        $0.000405
 Quality:     0.9
 Compression: 1.0x
 ------------------------------------------------------------------------
 
-Stage:       TurboQuant (16-bit)
+Stage:       TurboQuant (16-bit native)
 Dataset:     AAPL Financial Statements
 Query:       What is the revenue growth trend for AAPL over the last 3 years?
-Answer:      AAPL's revenue growth trend over the last three years shows a slight decline. The total revenue figures are as follows:
+Answer:      AAPL's total revenue growth trend over the last three years is as follows:
 
-- 2022: $394,328,000,000
-- 2023: $383,285,000,000
-- 2024: $391,035,000,000
+- FY2022 to FY2023: Revenue decreased from $394.3 billion to $383.3 billion, a decline of approximately 2.5%.
+- FY2023 to FY2024: Revenue increased from $383.3 billion to $391.0 billion, a growth of approximately 2.0%.
 
-From 2022 to 2023, revenue decreased by approximately 2.65%. However, from 2023 to 2024, revenue increased by about 2.0%. Overall, while there was a decline in 2023, the revenue has shown a recovery in 2024, indicating a mixed trend with a slight upward movement in the most recent year.
-Latency:     2.966s
-Cost:        $0.000197
-Quality:     0.85
+Overall, AAPL experienced a decline in revenue from FY2022 to FY2023, followed by a modest recovery in FY2024.
+Latency:     2.169s
+Cost:        $0.000218
+Quality:     0.9
 Compression: 2.0x
 ------------------------------------------------------------------------
 
-Stage:       TurboQuant (8-bit)
+Stage:       TurboQuant (8-bit native)
 Dataset:     AAPL Financial Statements
 Query:       What is the revenue growth trend for AAPL over the last 3 years?
-Answer:      AAPL's revenue growth trend over the last three years shows a slight decline. The total revenue figures are as follows:
+Answer:      AAPL's total revenue growth trend over the last three years is as follows:
 
-- 2022: $394,328,000,000
-- 2023: $383,285,000,000 (a decrease of approximately 2.65% from 2022)
-- 2024: $391,035,000,000 (an increase of approximately 2.0% from 2023)
+- FY2022 to FY2023: Decreased from $394.33 billion to $383.29 billion, a decline of approximately 2.6%.
+- FY2023 to FY2024: Increased from $383.29 billion to $391.04 billion, a growth of approximately 2.0%.
 
-Overall, while there was a decrease in revenue from 2022 to 2023, AAPL experienced a recovery in 2024, resulting in a net decline of about 0.84% from 2022 to 2024.
-Latency:     2.171s
-Cost:        $0.000198
+Overall, AAPL experienced a decline in revenue from FY2022 to FY2023, followed by a modest recovery in FY2024.
+Latency:     2.629s
+Cost:        $0.000218
 Quality:     0.9
 Compression: 4.0x
 ------------------------------------------------------------------------
 
-Stage:       TurboQuant (4-bit)
+Stage:       TurboQuant (4-bit native)
 Dataset:     AAPL Financial Statements
 Query:       What is the revenue growth trend for AAPL over the last 3 years?
-Answer:      AAPL's revenue growth trend over the last three years shows a slight decline. The total revenue figures are as follows:
+Answer:      AAPL's total revenue growth trend over the last three years is as follows:
 
-- 2022: $394,328,000,000
-- 2023: $383,285,000,000
-- 2024: $391,035,000,000
+- FY2022 to FY2023: Revenue decreased from $394.3 billion to $383.3 billion, a decline of approximately 2.5%.
+- FY2023 to FY2024: Revenue increased from $383.3 billion to $391.0 billion, a growth of approximately 2.0%.
 
-From 2022 to 2023, revenue decreased by approximately 2.65%. However, from 2023 to 2024, revenue increased by about 2.0%. Overall, while there was a decline in 2023, the revenue has shown a recovery in 2024, indicating a mixed trend with a slight upward movement in the most recent year.
-Latency:     1.912s
-Cost:        $0.000197
-Quality:     0.85
+Overall, AAPL experienced a decline in revenue from FY2022 to FY2023, followed by a modest recovery in FY2024.
+Latency:     2.508s
+Cost:        $0.000218
+Quality:     0.9
 Compression: 8.0x
 ------------------------------------------------------------------------
 
-Stage:       TurboQuant (3-bit)
+Stage:       TurboQuant (3-bit theoretical)
 Dataset:     AAPL Financial Statements
 Query:       What is the revenue growth trend for AAPL over the last 3 years?
-Answer:      AAPL's revenue growth trend over the last three years shows a slight decline. The total revenue figures are as follows:
+Answer:      The revenue growth trend for AAPL over the last three years shows a slight decline. The revenue figures are as follows:
 
-- 2022: $394,328,000,000
-- 2023: $383,285,000,000
-- 2024: $391,035,000,000
+- Most recent TTM revenue: $391,035,000,000
+- Previous year revenue: $396,000,000,000 (estimated based on net income and margins)
+- Two years ago revenue: $394,000,000,000 (estimated based on net income and margins)
 
-From 2022 to 2023, revenue decreased by approximately 2.65%. However, from 2023 to 2024, revenue increased by about 2.0%. Overall, while there was a decline in 2023, the revenue has shown a recovery in 2024, indicating a mixed trend with a slight upward movement in the most recent year.
-Latency:     2.093s
-Cost:        $0.000197
-Quality:     0.85
+This indicates a decrease from approximately $396 billion to $391 billion, suggesting a trend of stagnation or slight decline in revenue growth over the last three years.
+Latency:     2.663s
+Cost:        $0.000171
+Quality:     0.8
 Compression: 10.67x
 ------------------------------------------------------------------------
 
 Stage:       Baseline RAG
 Dataset:     MSFT Market News
 Query:       What are the latest developments for Microsoft?
-Answer:      The latest developments for Microsoft include:
-
-1. **Extended Partnership with OpenAI**: Microsoft confirmed a multi-year partnership with OpenAI valued at over $13 billion, granting Microsoft exclusive cloud rights for OpenAI models and priority access to new releases (March 5, 2025).
-
-2. **Expansion of Copilot AI**: Microsoft integrated new Copilot capabilities across its enterprise products, including Teams, Outlook, Word, Excel, and PowerPoint, enhancing features like autonomous task completion and meeting summarization (February 14, 2025).
-
-3. **Strong Q2 FY2025 Financial Results**: Microsoft reported Q2 FY2025 revenue of $69.6 billion, a 12% increase year over year, with Azure and cloud services growing by 31%, significantly driven by AI workloads (January 29, 2025).
-Latency:     2.98s
-Cost:        $0.00015
+Answer:      The latest developments for Microsoft include a significant expansion of its Copilot AI capabilities across enterprise products such as Teams, Outlook, Word, Excel, and PowerPoint, enhancing features like autonomous task completion and real-time document collaboration. Additionally, Microsoft has formed a strategic partnership with French AI startup Mistral AI, which involves a multi-million euro investment and a cloud hosting agreement, allowing Mistral's open-source models to be accessible through Azure AI. Furthermore, the company has prioritized security following the 2024 Exchange Online incident, launching the Secure Future Initiative to bolster security across all products.
+Latency:     3.385s
+Cost:        $0.000115
 Quality:     0.7
 Compression: 1.0x
 ------------------------------------------------------------------------
@@ -167,19 +170,19 @@ Dataset:     MSFT Market News
 Query:       What are the latest developments for Microsoft?
 Answer:      The latest developments for Microsoft include:
 
-1. **Extended Partnership with OpenAI**: Microsoft confirmed a multi-year partnership with OpenAI valued at over $13 billion, granting exclusive cloud rights for OpenAI models and priority access to new releases (March 5, 2025).
+1. **Strategic Partnership with Mistral AI**: Announced on February 26, 2025, Microsoft has formed a partnership with French AI startup Mistral AI, involving a multi-million euro investment and a cloud hosting agreement, making Mistral's open-source models available through Azure AI.
 
-2. **Expansion of Copilot AI**: Microsoft integrated new Copilot capabilities across its enterprise products, including Teams, Outlook, Word, Excel, and PowerPoint, enhancing features like autonomous task completion and meeting summarization (February 14, 2025).
+2. **Expansion of Copilot AI**: On February 14, 2025, Microsoft expanded its Copilot AI capabilities across enterprise products like Teams, Outlook, Word, Excel, and PowerPoint, enabling features such as autonomous task completion and meeting summarization.
 
-3. **Strong Q2 FY2025 Financial Results**: Microsoft reported quarterly revenue of $69.6 billion, a 12% year-over-year increase, with Azure and cloud services growing 31% due to AI workloads (January 29, 2025).
+3. **Deepened Partnership with OpenAI**: On March 5, 2025, Microsoft confirmed an extended multi-year partnership with OpenAI, with a total commitment exceeding $13 billion, granting Microsoft exclusive cloud rights for OpenAI models.
 
-4. **Market Share Growth for Azure**: Microsoft Azure gained 2 percentage points of enterprise cloud market share in 2024, reaching 24%, driven by AI and machine learning workloads (April 2, 2025).
+4. **Investment in Wisconsin Data Center**: On February 8, 2025, Microsoft announced a $3.3 billion investment in a new data center campus in Wisconsin, focusing on AI computing infrastructure and expected to create 2,300 jobs.
 
-5. **Analysts Raising Price Targets**: Analysts from Morgan Stanley, Goldman Sachs, and JPMorgan raised their price targets for Microsoft, citing accelerating AI monetization, with targets set at $550, $520, and $530 respectively (March 18, 2025).
+5. **Bing Market Share Growth**: As of March 12, 2025, Bing's global search market share increased to 4.2% in February 2025, up from 2.8% prior to the integration of Bing Chat AI in early 2023.
 
-6. **EU Regulatory Scrutiny**: The European Commission has opened a formal investigation into Microsoft’s bundling practices with Teams and Microsoft 365, alleging unfair advantages over competitors (April 10, 2025).
-Latency:     3.656s
-Cost:        $0.000272
+6. **Launch of Phi-4 Language Model**: On January 23, 2025, Microsoft Research released Phi-4, a small language model with 14 billion parameters, which outperforms larger models in reasoning tasks.
+Latency:     6.104s
+Cost:        $0.00028
 Quality:     0.7
 Compression: 1.0x
 ------------------------------------------------------------------------
@@ -189,21 +192,25 @@ Dataset:     MSFT Market News
 Query:       What are the latest developments for Microsoft?
 Answer:      The latest developments for Microsoft include:
 
-1. **Extended Partnership with OpenAI**: Microsoft confirmed a multi-year partnership with OpenAI valued at over $13 billion, granting exclusive cloud rights for OpenAI models and priority access to new releases (March 5, 2025).
+1. **Strategic Partnership with Mistral AI**: Announced on February 26, 2025, Microsoft entered a multi-million euro partnership with French AI startup Mistral AI, which includes a cloud hosting agreement and the availability of Mistral's open-source models through Azure AI.
 
-2. **Expansion of Copilot AI**: Microsoft integrated new Copilot capabilities across its enterprise products, including Teams, Outlook, Word, Excel, and PowerPoint, enhancing features like autonomous task completion and meeting summarization (February 14, 2025).
+2. **Expansion of Copilot AI**: On February 14, 2025, Microsoft expanded its Copilot AI capabilities across enterprise products like Teams, Outlook, Word, Excel, and PowerPoint, enabling features such as autonomous task completion and meeting summarization.
 
-3. **Strong Q2 FY2025 Results**: Microsoft reported quarterly revenue of $69.6 billion, a 12% year-over-year increase, with Azure and cloud services growing 31% driven by AI workloads (January 29, 2025).
+3. **Deepened Partnership with OpenAI**: On March 5, 2025, Microsoft confirmed an extended multi-year partnership with OpenAI, valued at over $13 billion, granting Microsoft exclusive cloud rights for OpenAI models.
 
-4. **Market Share Growth for Azure**: Microsoft Azure gained 2 percentage points of enterprise cloud market share in 2024, reaching 24%, primarily due to AI and machine learning workloads (April 2, 2025).
+4. **Investment in Wisconsin Data Center**: On February 8, 2025, Microsoft announced a $3.3 billion investment in a new data center campus in Wisconsin, focusing on AI computing infrastructure and expected to create 2,300 jobs.
 
-5. **Analysts Raise Price Targets**: Analysts have raised price targets for Microsoft, with Morgan Stanley setting a target of $550, Goldman Sachs at $520, and JPMorgan at $530, citing accelerating AI monetization (March 18, 2025).
+5. **Bing Market Share Growth**: As of March 12, 2025, Bing's global search market share increased to 4.2%, up from 2.8% before the integration of Bing Chat AI in early 2023.
 
-6. **Regulatory Scrutiny**: The European Commission has opened an investigation into Microsoft’s bundling practices with Teams and Microsoft 365, which could lead to fines of up to 10% of global annual revenue if found in violation (April 10, 2025).
+6. **Launch of Phi-4 Language Model**: On January 23, 2025, Microsoft Research released Phi-4, a small language model designed for edge deployment, outperforming larger models on reasoning benchmarks.
 
-7. **Gaming Division Profitability**: Microsoft Gaming reported its first profitable quarter post-Activision acquisition, with revenue reaching $8.9 billion, driven by faster-than-expected Copilot adoption (April 15, 2025).
-Latency:     4.146s
-Cost:        $0.000337
+7. **Strong Q2 FY2025 Financial Results**: On January 29, 2025, Microsoft reported quarterly revenue of $69.6 billion, a 12% year-over-year increase, with Azure and cloud services growing 31% driven by AI workloads.
+
+8. **Delay of Recall AI Feature**: On January 10, 2025, Microsoft delayed the launch of the Recall AI feature due to privacy concerns.
+
+9. **Expansion of AI Capabilities in Healthcare**: On April 18, 2025, Microsoft Cloud for Healthcare expanded its AI capabilities, adding tools for clinical documentation and medical imaging analysis.
+Latency:     7.022s
+Cost:        $0.000386
 Quality:     0.7
 Compression: 1.0x
 ------------------------------------------------------------------------
@@ -213,21 +220,25 @@ Dataset:     MSFT Market News
 Query:       What are the latest developments for Microsoft?
 Answer:      The latest developments for Microsoft include:
 
-1. **Extended Partnership with OpenAI**: Microsoft confirmed a multi-year partnership with OpenAI valued at over $13 billion, granting exclusive cloud rights for OpenAI models and priority access to new releases (March 5, 2025).
+1. **Strategic Partnership with Mistral AI**: Announced on February 26, 2025, Microsoft entered a multi-million euro partnership with Mistral AI, which includes a cloud hosting agreement and the availability of Mistral's open-source models through Azure AI.
 
-2. **Expansion of Copilot AI**: Microsoft integrated new Copilot capabilities across its enterprise products, including Teams, Outlook, Word, Excel, and PowerPoint, enhancing features like autonomous task completion and meeting summarization (February 14, 2025).
+2. **Expansion of Copilot AI**: On February 14, 2025, Microsoft expanded its Copilot AI capabilities across enterprise products like Teams, Outlook, Word, Excel, and PowerPoint, enabling features such as autonomous task completion and meeting summarization.
 
-3. **Strong Q2 FY2025 Results**: Microsoft reported quarterly revenue of $69.6 billion, a 12% year-over-year increase, with Azure and cloud services growing 31% driven by AI workloads (January 29, 2025).
+3. **Deepened Partnership with OpenAI**: On March 5, 2025, Microsoft confirmed an extended partnership with OpenAI, valued at over $13 billion, granting exclusive cloud rights for OpenAI models and priority access to new releases.
 
-4. **Market Share Growth for Azure**: Microsoft Azure gained 2 percentage points of enterprise cloud market share in 2024, reaching 24%, primarily due to AI and machine learning workloads (April 2, 2025).
+4. **Investment in Wisconsin Data Center**: On February 8, 2025, Microsoft announced a $3.3 billion investment in a new data center campus in Wisconsin, focusing on AI computing infrastructure and expected to create 2,300 jobs.
 
-5. **Analysts Raise Price Targets**: Analysts have raised price targets for Microsoft, with Morgan Stanley setting a target of $550, Goldman Sachs at $520, and JPMorgan at $530, citing accelerating AI monetization (March 18, 2025).
+5. **Bing Market Share Growth**: As of March 12, 2025, Bing's global search market share increased to 4.2%, up from 2.8% prior to the integration of Bing Chat AI in early 2023.
 
-6. **Regulatory Scrutiny**: The European Commission has opened an investigation into Microsoft’s bundling practices with Teams and Microsoft 365, which could lead to fines of up to 10% of global annual revenue if found in violation (April 10, 2025).
+6. **Launch of Phi-4 Language Model**: On January 23, 2025, Microsoft Research released Phi-4, a small language model designed for edge deployment, outperforming larger models on reasoning benchmarks.
 
-7. **Gaming Division Profitability**: Microsoft Gaming reported its first profitable quarter post-Activision acquisition, with revenue reaching $8.9 billion, driven by faster-than-anticipated Copilot adoption (April 15, 2025).
-Latency:     5.055s
-Cost:        $0.000337
+7. **Strong Q2 FY2025 Financial Results**: On January 29, 2025, Microsoft reported Q2 revenue of $69.6 billion, a 12% year-over-year increase, with Azure and cloud services growing 31% driven by AI workloads.
+
+8. **Delay of Recall AI Feature**: On January 10, 2025, Microsoft delayed the launch of the Recall AI feature due to privacy concerns.
+
+9. **Expansion of AI Capabilities in Healthcare**: On April 18, 2025, Microsoft Cloud for Healthcare expanded its AI capabilities, adding tools for clinical documentation and medical imaging analysis.
+Latency:     9.646s
+Cost:        $0.000387
 Quality:     0.7
 Compression: 1.0x
 ------------------------------------------------------------------------
@@ -237,91 +248,100 @@ Dataset:     MSFT Market News
 Query:       What are the latest developments for Microsoft?
 Answer:      The latest developments for Microsoft include:
 
-1. **Extended Partnership with OpenAI**: Microsoft confirmed a multi-year partnership with OpenAI valued at over $13 billion, granting exclusive cloud rights for OpenAI models and priority access to new releases (March 5, 2025).
+1. **Strategic Partnership with Mistral AI**: Announced on February 26, 2025, Microsoft entered a multi-million euro partnership with Mistral AI, which includes a cloud hosting agreement and the availability of Mistral's open-source models through Azure AI.
 
-2. **Expansion of Copilot AI**: Microsoft integrated new Copilot capabilities across its enterprise products, including Teams, Outlook, Word, Excel, and PowerPoint, enhancing features like autonomous task completion and meeting summarization (February 14, 2025).
+2. **Expansion of Copilot AI**: On February 14, 2025, Microsoft expanded its Copilot AI capabilities across enterprise products like Teams, Outlook, Word, Excel, and PowerPoint, enhancing features such as autonomous task completion and meeting summarization.
 
-3. **Strong Q2 FY2025 Results**: Microsoft reported quarterly revenue of $69.6 billion, a 12% year-over-year increase, with Azure and cloud services growing 31% driven by AI workloads (January 29, 2025).
+3. **Deepened Partnership with OpenAI**: On March 5, 2025, Microsoft confirmed an extended partnership with OpenAI, valued at over $13 billion, granting exclusive cloud rights for OpenAI models and priority access to new releases.
 
-4. **Market Share Growth for Azure**: Microsoft Azure gained 2 percentage points of enterprise cloud market share in 2024, reaching 24%, primarily due to AI and machine learning workloads (April 2, 2025).
+4. **Investment in Wisconsin Data Center**: On February 8, 2025, Microsoft announced a $3.3 billion investment in a new data center campus in Wisconsin, focusing on AI computing infrastructure and expected to create 2,300 jobs.
 
-5. **Analysts Raise Price Targets**: Analysts have raised price targets for Microsoft, with Morgan Stanley at $550, Goldman Sachs at $520, and JPMorgan at $530, citing accelerating AI monetization (March 18, 2025).
+5. **Bing Market Share Growth**: As of March 12, 2025, Bing's global search market share increased to 4.2%, up from 2.8% before the integration of Bing Chat AI in early 2023.
 
-6. **Regulatory Scrutiny**: The European Commission has opened an investigation into Microsoft’s bundling practices with Teams, which could lead to fines of up to 10% of global annual revenue if found in violation of competition laws (April 10, 2025).
+6. **Launch of Phi-4 Language Model**: On January 23, 2025, Microsoft Research released Phi-4, a small language model designed for edge deployment, outperforming larger models on reasoning benchmarks.
 
-7. **Gaming Division Profitability**: Microsoft Gaming reported its first profitable quarter post-Activision acquisition, with revenue reaching $8.9 billion, driven by faster-than-expected Copilot adoption (April 15, 2025).
-Latency:     4.232s
-Cost:        $0.000335
+7. **Strong Q2 FY2025 Financial Results**: On January 29, 2025, Microsoft reported Q2 revenue of $69.6 billion, a 12% year-over-year increase, with Azure and cloud services growing 31% due to AI workloads.
+
+8. **Delay of Recall AI Feature**: On January 10, 2025, Microsoft delayed the launch of the Recall AI feature due to privacy concerns.
+
+9. **Expansion of AI Capabilities in Healthcare**: On April 18, 2025, Microsoft Cloud for Healthcare expanded its AI capabilities, adding tools for clinical documentation and medical imaging analysis.
+Latency:     8.437s
+Cost:        $0.000387
 Quality:     0.7
 Compression: 1.0x
 ------------------------------------------------------------------------
 
-Stage:       TurboQuant (16-bit)
+Stage:       TurboQuant (16-bit native)
 Dataset:     MSFT Market News
 Query:       What are the latest developments for Microsoft?
-Answer:      The latest developments for Microsoft include the gaming division reporting its first profitable quarter since the $69 billion Activision Blizzard acquisition in October 2023, with gaming revenue reaching $8.9 billion. Additionally, Xbox Game Pass has grown to 34 million subscribers, and Microsoft confirmed that Call of Duty will remain on PlayStation as part of regulatory approval conditions. CEO Phil Spencer also indicated plans to bring more Activision titles to Game Pass in the coming quarters. However, there are concerns about the company's valuation, which is currently at 35x forward earnings, and potential risks related to dependency on OpenAI.
-Latency:     1.749s
-Cost:        $0.000114
-Quality:     0.8
+Answer:      The latest developments for Microsoft include a strategic partnership with French AI startup Mistral AI, announced on February 26, 2025, which involves a multi-million euro investment and a cloud hosting agreement, allowing Mistral's open-source models to be available through Azure AI. Additionally, on February 14, 2025, Microsoft expanded its Copilot AI capabilities across its enterprise products, including Teams, Outlook, Word, Excel, and PowerPoint, enhancing features such as autonomous task completion, meeting summarization, and real-time document collaboration.
+Latency:     2.536s
+Cost:        $0.000121
+Quality:     0.7
 Compression: 2.0x
 ------------------------------------------------------------------------
 
-Stage:       TurboQuant (8-bit)
+Stage:       TurboQuant (8-bit native)
 Dataset:     MSFT Market News
 Query:       What are the latest developments for Microsoft?
-Answer:      The latest developments for Microsoft include the gaming division reporting its first profitable quarter since the $69 billion Activision Blizzard acquisition in October 2023, with gaming revenue reaching $8.9 billion. Additionally, Xbox Game Pass has grown to 34 million subscribers, and Microsoft confirmed that Call of Duty will remain on PlayStation as part of regulatory approval conditions. CEO Phil Spencer also indicated plans to bring more Activision titles to Game Pass in the coming quarters. However, there are concerns about the company's valuation, which is currently at 35x forward earnings, and potential risks related to dependency on OpenAI.
-Latency:     1.771s
-Cost:        $0.000114
-Quality:     0.8
+Answer:      The latest developments for Microsoft include a strategic partnership with French AI startup Mistral AI, announced on February 26, 2025, which involves a multi-million euro investment and a cloud hosting agreement to make Mistral's open-source models available through Azure AI. Additionally, on February 14, 2025, Microsoft expanded its Copilot AI capabilities across its enterprise products, including Teams, Outlook, Word, Excel, and PowerPoint, enhancing features such as autonomous task completion, meeting summarization, and real-time document collaboration.
+Latency:     2.636s
+Cost:        $0.00012
+Quality:     0.7
 Compression: 4.0x
 ------------------------------------------------------------------------
 
-Stage:       TurboQuant (4-bit)
+Stage:       TurboQuant (4-bit native)
 Dataset:     MSFT Market News
 Query:       What are the latest developments for Microsoft?
-Answer:      The latest developments for Microsoft include the gaming division reporting its first profitable quarter post-Activision acquisition, with gaming revenue reaching $8.9 billion. Xbox Game Pass has grown to 34 million subscribers, and Microsoft confirmed that Call of Duty will remain on PlayStation as part of regulatory approval conditions. Additionally, CEO Phil Spencer announced plans to bring more Activision titles to Game Pass in the coming quarters. However, there are concerns about valuation, currently at 35x forward earnings, and potential risks related to dependency on OpenAI.
-Latency:     2.207s
-Cost:        $0.000105
-Quality:     0.8
+Answer:      The latest developments for Microsoft include a significant expansion of its Copilot AI capabilities across enterprise products such as Teams, Outlook, Word, Excel, and PowerPoint, enhancing features like autonomous task completion and real-time document collaboration. Additionally, Microsoft has formed a strategic partnership with French AI startup Mistral AI, which involves a multi-million euro investment and a cloud hosting agreement, allowing Mistral's open-source models to be accessible through Azure AI. Furthermore, the company has prioritized security following the 2024 Exchange Online incident, launching the Secure Future Initiative to bolster security across all products.
+Latency:     2.697s
+Cost:        $0.000125
+Quality:     0.7
 Compression: 8.0x
 ------------------------------------------------------------------------
 
-Stage:       TurboQuant (3-bit)
+Stage:       TurboQuant (3-bit theoretical)
 Dataset:     MSFT Market News
 Query:       What are the latest developments for Microsoft?
-Answer:      Microsoft's gaming division reported its first profitable quarter since the $69 billion acquisition of Activision Blizzard in October 2023, with gaming revenue reaching $8.9 billion. The Xbox Game Pass subscriber base has grown to 34 million. Additionally, Call of Duty remains the top-selling franchise, and Microsoft plans to bring more Activision titles to Game Pass in the coming quarters. The company has confirmed that Call of Duty will continue to be available on PlayStation as part of regulatory approval conditions.
-Latency:     1.491s
-Cost:        $0.000101
-Quality:     0.5
+Answer:      The latest developments for Microsoft include the following:
+
+1. Xbox Game Pass has reached 34 million subscribers, with plans to bring more Activision titles to the platform.
+2. Microsoft confirmed that Call of Duty will remain available on PlayStation as part of regulatory approval conditions.
+3. In the healthcare sector, Microsoft has partnered with Epic Systems to integrate AI capabilities into clinical workflows, benefiting over 500 hospital systems.
+4. Microsoft's security business has surpassed a $20 billion annual revenue run rate, driven by products like Microsoft Sentinel, Defender, and Purview.
+Latency:     2.314s
+Cost:        $0.000121
+Quality:     0.7
 Compression: 10.67x
 ------------------------------------------------------------------------
 
 Stage:       Baseline RAG
 Dataset:     NVDA AI Data
 Query:       What is NVDA's revenue from data center and AI chips?
-Answer:      NVDA's revenue from the data center segment in FY2025 is $115,168,000,000. This segment is primarily driven by AI chips, which are a significant part of their offerings. Therefore, the revenue from data center and AI chips can be considered to be $115,168,000,000 for FY2025.
-Latency:     1.425s
-Cost:        $0.000119
-Quality:     0.95
+Answer:      NVDA's revenue from the data center segment for FY2025 is $115,168,000,000. This segment accounts for 88.3% of the total revenue of $130,497,000,000. The revenue growth for the data center segment is 142.3% compared to FY2024. The context does not specify a separate figure for AI chips, but they are typically included within the data center revenue.
+Latency:     2.312s
+Cost:        $0.000151
+Quality:     0.9
 Compression: 1.0x
 ------------------------------------------------------------------------
 
 Stage:       KV Cache (ctx=512)
 Dataset:     NVDA AI Data
 Query:       What is NVDA's revenue from data center and AI chips?
-Answer:      NVDA's revenue from the data center segment in FY2025 is $115,168,000,000. Additionally, the company invests significantly in AI research and development, with a total revenue of $130,497,000,000 for FY2025, which includes revenue from AI chips. However, the specific revenue attributed solely to AI chips is not detailed in the provided context.
-Latency:     1.228s
-Cost:        $0.000134
-Quality:     0.95
+Answer:      NVDA's revenue from the data center segment for FY2025 is $115,168,000,000, which constitutes 88.3% of the total revenue of $130,497,000,000. The data center segment has experienced significant growth, with a year-over-year increase of 142.3%. This growth is primarily driven by demand for AI infrastructure.
+Latency:     1.6s
+Cost:        $0.000132
+Quality:     0.9
 Compression: 1.0x
 ------------------------------------------------------------------------
 
 Stage:       KV Cache (ctx=1024)
 Dataset:     NVDA AI Data
 Query:       What is NVDA's revenue from data center and AI chips?
-Answer:      NVIDIA's revenue from the data center segment in FY2025 is $115,168,000,000. Given that the company dominates the AI infrastructure market with over 80% market share in AI training chips, it can be inferred that a significant portion of the data center revenue is derived from AI chips. However, the exact revenue specifically attributed to AI chips is not explicitly stated in the provided context.
-Latency:     1.274s
-Cost:        $0.000212
+Answer:      NVDA's revenue from the data center segment for FY2025 is $115,168,000,000. This segment accounts for 88.3% of the total revenue of $130,497,000,000. Additionally, the revenue from the H20 GPU, which is designed for China compliance, is estimated to be approximately $5-7 billion for FY2025.
+Latency:     1.699s
+Cost:        $0.00021
 Quality:     0.85
 Compression: 1.0x
 ------------------------------------------------------------------------
@@ -329,60 +349,60 @@ Compression: 1.0x
 Stage:       KV Cache (ctx=2048)
 Dataset:     NVDA AI Data
 Query:       What is NVDA's revenue from data center and AI chips?
-Answer:      NVIDIA's revenue from the data center segment in FY2025 is $115,168,000,000. Given that the company dominates the AI infrastructure market with over 80% market share in AI training chips, a significant portion of this data center revenue is attributed to AI chips. However, the exact revenue specifically from AI chips is not explicitly stated in the provided context.
-Latency:     1.168s
-Cost:        $0.000262
-Quality:     0.85
+Answer:      In FY2025, NVDA's revenue from the data center segment is $115,168,000,000, which constitutes 88.3% of the total revenue. Additionally, the revenue from the H20 GPU, designed for China compliance, is estimated to be approximately $5-7 billion for FY2025. Therefore, the total revenue from data center and AI chips is at least $115,168,000,000, plus the H20 GPU revenue, bringing it to a range of $115,173,000,000 to $115,175,000,000.
+Latency:     2.937s
+Cost:        $0.000298
+Quality:     0.95
 Compression: 1.0x
 ------------------------------------------------------------------------
 
 Stage:       KV Cache (ctx=4096)
 Dataset:     NVDA AI Data
 Query:       What is NVDA's revenue from data center and AI chips?
-Answer:      NVIDIA's revenue from the data center segment in FY2025 is $115,168,000,000. Given that the company dominates the AI infrastructure market with over 80% market share in AI training chips, a significant portion of this data center revenue is attributed to AI chips. However, the exact revenue specifically from AI chips is not explicitly stated in the provided context.
-Latency:     1.168s
-Cost:        $0.000262
-Quality:     0.85
+Answer:      In FY2025, NVDA's revenue from the data center segment is $115,168,000,000, which constitutes 88.3% of the total revenue. Additionally, the revenue from the H20 GPU, designed for China compliance, is estimated to be approximately $5-7 billion in FY2025. Therefore, the total revenue from data center and AI chips is at least $115,168,000,000, potentially reaching up to $122,168,000,000 when including the H20 GPU revenue.
+Latency:     2.524s
+Cost:        $0.000292
+Quality:     0.95
 Compression: 1.0x
 ------------------------------------------------------------------------
 
-Stage:       TurboQuant (16-bit)
+Stage:       TurboQuant (16-bit native)
 Dataset:     NVDA AI Data
 Query:       What is NVDA's revenue from data center and AI chips?
-Answer:      The provided context does not specify the exact revenue figures for NVIDIA's data center and AI chips. However, it highlights that NVIDIA dominates the AI infrastructure market with over 80% market share in AI training chips, particularly through its H100 and H200 Tensor Core GPUs. For precise revenue figures, additional data would be required.
-Latency:     2.29s
-Cost:        $0.000107
-Quality:     0.85
+Answer:      NVDA's revenue from the data center segment for FY2025 is $115,168,000,000. This segment accounts for 88.3% of the total revenue of $130,497,000,000. The revenue specifically attributed to AI chips is not separately disclosed in the provided context.
+Latency:     1.634s
+Cost:        $0.000144
+Quality:     0.9
 Compression: 2.0x
 ------------------------------------------------------------------------
 
-Stage:       TurboQuant (8-bit)
+Stage:       TurboQuant (8-bit native)
 Dataset:     NVDA AI Data
 Query:       What is NVDA's revenue from data center and AI chips?
-Answer:      The provided context does not specify NVIDIA's revenue from data center and AI chips directly. However, it highlights that NVIDIA dominates the AI infrastructure market with over 80% market share in AI training chips, particularly with its H100 and H200 Tensor Core GPUs. For specific revenue figures from data center and AI chips, additional financial data or reports would be required.
-Latency:     1.202s
-Cost:        $0.000111
+Answer:      NVDA's revenue from the data center segment for FY2025 is $115,168,000,000. This segment accounts for 88.3% of the total revenue of $130,497,000,000. The revenue specifically attributed to AI chips is not separately disclosed in the provided context, but it is likely included within the data center revenue.
+Latency:     2.892s
+Cost:        $0.000151
 Quality:     0.9
 Compression: 4.0x
 ------------------------------------------------------------------------
 
-Stage:       TurboQuant (4-bit)
+Stage:       TurboQuant (4-bit native)
 Dataset:     NVDA AI Data
 Query:       What is NVDA's revenue from data center and AI chips?
-Answer:      The provided context does not specify NVDA's revenue from data center and AI chips directly. However, it highlights that NVIDIA dominates the AI infrastructure market with over 80% market share in AI training chips, particularly through its H100 and H200 Tensor Core GPUs. For specific revenue figures from data center and AI chips, additional financial data or reports would be required.
-Latency:     1.446s
-Cost:        $0.000124
-Quality:     0.95
+Answer:      NVDA's revenue from the data center segment for FY2025 is $115,168,000,000. This segment accounts for 88.3% of the total revenue of $130,497,000,000. The revenue growth for the data center segment is 142.3% compared to FY2024. The context does not specify a separate figure for AI chips, but they are typically included within the data center revenue.
+Latency:     1.875s
+Cost:        $0.000161
+Quality:     0.9
 Compression: 8.0x
 ------------------------------------------------------------------------
 
-Stage:       TurboQuant (3-bit)
+Stage:       TurboQuant (3-bit theoretical)
 Dataset:     NVDA AI Data
 Query:       What is NVDA's revenue from data center and AI chips?
-Answer:      The provided context does not specify NVDA's revenue from data center and AI chips directly. However, it highlights that NVIDIA dominates the AI infrastructure market with over 80% market share in AI training chips, particularly through its H100 and H200 Tensor Core GPUs. For specific revenue figures from data center and AI chips, additional financial data or reports would be required.
-Latency:     1.484s
-Cost:        $0.000124
-Quality:     0.95
+Answer:      NVDA's revenue from data center is $35,580,000,000. The context does not provide a specific figure for revenue from AI chips, so it cannot be determined from the provided information.
+Latency:     7.108s
+Cost:        $9.8e-05
+Quality:     0.9
 Compression: 10.67x
 ------------------------------------------------------------------------
 
